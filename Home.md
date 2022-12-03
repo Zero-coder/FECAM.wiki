@@ -1,4 +1,4 @@
-Welcome to the FECAM wiki!Our work is featured by:
+## Welcome to the FECAM wiki!Our work is featured by:
 - [x] Support **Six** popular time-series forecasting datasets, namely Electricity Transformer Temperature (ETTh1, ETTh2 and ETTm1,ETTm2) , Traffic, National Illness, Electricity and Exchange Rate , ranging from power, energy, finance,illness and traffic domains.
 - [x] **We generalize FECAM into a module which can be flexibly and easily applied into any deep learning models within just few code lines.**
 - [x] Provide all training logs.
